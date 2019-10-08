@@ -1,4 +1,5 @@
 # MVP
+First MVP release feature set. 
 ***
 
 - [X] [#3](../../issues/3) Hide archived projects from project selector
