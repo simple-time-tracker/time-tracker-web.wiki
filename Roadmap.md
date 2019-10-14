@@ -3,8 +3,8 @@ First MVP release feature set.
 ***
 
 - [X] [#3](../../issues/3) Hide archived projects from project selector
-- [ ] [#24](../../issues/24) Integrate with EsLint
-- [ ] [#25](../../issues/25) Integrate with Prettier
+- [X] [#24](../../issues/24) Integrate with EsLint
+- [X] [#25](../../issues/25) Integrate with Prettier
 - [ ] [#29](../../issues/29) Test coverage
 - [ ] [#6](../../issues/6) Ability to edit time entries
 - [ ] [#8](../../issues/8) Add visual timer to show how much time is spent on current entry
