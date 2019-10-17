@@ -2,7 +2,7 @@
 First MVP release feature set. 
 ***
 
-- [X] [#3](../../issues/3) Hide archived projects from project selector
+- [X] [#3](../issues/3) Hide archived projects from project selector
 - [X] [#24](../../issues/24) Integrate with EsLint
 - [X] [#25](../../issues/25) Integrate with Prettier
 - [ ] [#29](../../issues/29) Test coverage
