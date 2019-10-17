@@ -3,13 +3,13 @@ First MVP release feature set.
 ***
 
 - [X] [#3](../issues/3) Hide archived projects from project selector
-- [X] [#24](../../issues/24) Integrate with EsLint
-- [X] [#25](../../issues/25) Integrate with Prettier
-- [ ] [#29](../../issues/29) Test coverage
-- [ ] [#6](../../issues/6) Ability to edit time entries
-- [ ] [#8](../../issues/8) Add visual timer to show how much time is spent on current entry
-- [ ] [#20](../../issues/20) Include navigation and routing
-- [ ] [#26](../../issues/26) Separate route for managing projects. (Archiving, editing, renaming)
-- [ ] [#28](../../issues/28) Paginate data retrieved from server
-- [ ] [#13](../../issues/13) Authorization. User management will be handled in keycloak.
-- [ ] [#27](../../issues/27) Allow user deletion
+- [X] [#24](../issues/24) Integrate with EsLint
+- [X] [#25](../issues/25) Integrate with Prettier
+- [ ] [#29](../issues/29) Test coverage
+- [ ] [#6](../issues/6) Ability to edit time entries
+- [ ] [#8](../issues/8) Add visual timer to show how much time is spent on current entry
+- [ ] [#20](../issues/20) Include navigation and routing
+- [ ] [#26](../issues/26) Separate route for managing projects. (Archiving, editing, renaming)
+- [ ] [#28](../issues/28) Paginate data retrieved from server
+- [ ] [#13](../issues/13) Authorization. User management will be handled in keycloak.
+- [ ] [#27](../issues/27) Allow user deletion
