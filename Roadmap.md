@@ -13,3 +13,4 @@ First MVP release feature set.
 - [ ] [#28](../issues/28) Paginate data retrieved from server
 - [X] [#13](../issues/13) Authorization. User management will be handled in keycloak.
 - [ ] [#27](../issues/27) Allow user deletion
+- [ ] [#36](../issues/36) Resolve prop-type warnings
