@@ -10,7 +10,7 @@ First MVP release feature set.
 - [ ] [#6](../issues/6) Ability to edit time entries
 - [X] [#8](../issues/8) Add visual timer to show how much time is spent on current entry
 - [X] [#20](../issues/20) Include navigation and routing
-- [ ] [#26](../issues/26) Project list. 
+- [X] [#26](../issues/26) Project list. 
 - [ ] [#51](../issues/51) Project management (Archiving, editing, renaming)
 - [ ] [#28](../issues/28) Paginate data retrieved from server
 - [X] [#13](../issues/13) Authorization. User management will be handled in keycloak.
