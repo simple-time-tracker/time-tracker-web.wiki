@@ -12,7 +12,7 @@ First MVP release feature set.
 - [X] [#20](../issues/20) Include navigation and routing
 - [X] [#26](../issues/26) Project list. 
 - [ ] [#51](../issues/51) Project management (Archiving, editing, renaming)
-- [ ] [#28](../issues/28) Paginate data retrieved from server
+- [X] [#28](../issues/28) Paginate data retrieved from server
 - [X] [#13](../issues/13) Authorization. User management will be handled in keycloak.
 - [ ] [#27](../issues/27) Allow user deletion
 - [X] [#36](../issues/36) Resolve prop-type warnings
